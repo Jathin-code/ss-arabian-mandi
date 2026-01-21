@@ -9,49 +9,49 @@
     {
       "id": "gallery-1",
       "description": "Close-up of a juicy piece of mutton on mandi rice.",
-      "imageUrl": "https://images.unsplash.com/photo-1612192933859-9464543ad306?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtdXR0b24lMjBtYW5kaXxlbnwwfHx8fDE3NjkwMzAxNjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1599558156182-a6e5444272a9?q=80&w=1080",
       "imageHint": "mutton mandi"
     },
     {
       "id": "gallery-2",
       "description": "BBQ chicken being grilled over charcoal.",
-      "imageUrl": "https://images.unsplash.com/photo-1653852886048-4ebf70ae4f87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYnElMjBjaGlja2VufGVufDB8fHx8MTc2OTAzMDE2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1598515214211-89d3c793749c?q=80&w=1080",
       "imageHint": "bbq chicken"
     },
     {
       "id": "gallery-3",
       "description": "A family enjoying a meal at the restaurant.",
-      "imageUrl": "https://images.unsplash.com/photo-1722739541715-1d59cde9cca4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyZXN0YXVyYW50JTIwZGluaW5nfGVufDB8fHx8MTc2OTAzMDE2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1080",
       "imageHint": "restaurant dining"
     },
     {
       "id": "gallery-4",
       "description": "A plate of paneer mandi with vegetables.",
-      "imageUrl": "https://images.unsplash.com/photo-1767114915989-c6ab3c8fc42e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYW5lZXIlMjBkaXNofGVufDB8fHx8MTc2ODk0NzI5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1589647363585-f4a7d38779df?q=80&w=1080",
       "imageHint": "paneer dish"
     },
     {
       "id": "gallery-5",
       "description": "Interior view of the S S Arabian Mandi restaurant.",
-      "imageUrl": "https://images.unsplash.com/photo-1667388969250-1c7220bf3f37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY4OTQ3OTg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1080",
       "imageHint": "restaurant interior"
     },
     {
       "id": "gallery-6",
       "description": "A bowl of traditional bone soup.",
-      "imageUrl": "https://images.unsplash.com/photo-1616501268826-ee9731c915d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzb3VwJTIwYm93bHxlbnwwfHx8fDE3Njg5NzExODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1547594383-a549248e114a?q=80&w=1080",
       "imageHint": "soup bowl"
     },
     {
       "id": "gallery-7",
       "description": "Extra mayonnaise and salad sides.",
-      "imageUrl": "https://images.unsplash.com/photo-1650072387363-3c957ac79f0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29uZGltZW50cyUyMHNhbGFkfGVufDB8fHx8MTc2OTAzMDE2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1540420773420-2850a80b0aa8?q=80&w=1080",
       "imageHint": "condiments salad"
     },
     {
       "id": "gallery-8",
       "description": "Takeaway package for mandi.",
-      "imageUrl": "https://images.unsplash.com/photo-1508170754725-6e9a5cfbcabf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0YWtlYXdheSUyMGJveHxlbnwwfHx8fDE3NjkwMzAxNjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1584344991471-0a544155b04c?q=80&w=1080",
       "imageHint": "takeaway box"
     },
     {
