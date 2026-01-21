@@ -7,54 +7,6 @@
       "imageHint": "mandi platter"
     },
     {
-      "id": "gallery-1",
-      "description": "Traditional Arabian restaurant interior with intricate details.",
-      "imageUrl": "https://images.unsplash.com/photo-1582322318285-a4b6b6d51f49?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "restaurant interior"
-    },
-    {
-      "id": "gallery-2",
-      "description": "Cozy corner in a restaurant with warm lighting.",
-      "imageUrl": "https://images.unsplash.com/photo-1600036263593-b1437b9a528c?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "restaurant corner"
-    },
-    {
-      "id": "gallery-3",
-      "description": "Restaurant with traditional floor seating and cushions.",
-      "imageUrl": "https://images.unsplash.com/photo-1627471320015-6b5a3434eb0e?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "floor seating"
-    },
-    {
-      "id": "gallery-4",
-      "description": "A delicious platter of chicken mandi.",
-      "imageUrl": "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "chicken mandi"
-    },
-    {
-      "id": "gallery-5",
-      "description": "A succulent piece of lamb on a bed of rice.",
-      "imageUrl": "https://images.unsplash.com/photo-1604503468809-51a82f05a1e3?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "mutton dish"
-    },
-    {
-      "id": "gallery-6",
-      "description": "A large family-style mandi platter to share.",
-      "imageUrl": "https://images.unsplash.com/photo-1607046588836-b9495bb8c5a6?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "mandi platter"
-    },
-    {
-      "id": "gallery-7",
-      "description": "Close-up of a flavorful chicken dish.",
-      "imageUrl": "https://images.unsplash.com/photo-1594221731131-4824b1792a27?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "chicken dish"
-    },
-    {
-      "id": "gallery-8",
-      "description": "A welcoming and elegant restaurant dining area.",
-      "imageUrl": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1080&auto=format&fit=crop",
-      "imageHint": "restaurant dining"
-    },
-    {
       "id": "map-placeholder",
       "description": "A map showing the location of the restaurant.",
       "imageUrl": "https://images.unsplash.com/photo-1548345680-f5475ea5df84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYXAlMjBsb2NhdGlvbnxlbnwwfHx8fDE3Njg5NDQ3ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",

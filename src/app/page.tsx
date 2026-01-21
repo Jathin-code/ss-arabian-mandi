@@ -3,7 +3,6 @@ import Hero from '@/components/landing/hero';
 import About from '@/components/landing/about';
 import Menu from '@/components/landing/menu';
 import Extras from '@/components/landing/extras';
-import Gallery from '@/components/landing/gallery';
 import Location from '@/components/landing/location';
 import Reviews from '@/components/landing/reviews';
 import Footer from '@/components/landing/footer';
@@ -17,7 +16,6 @@ export default function Home() {
         <About />
         <Menu />
         <Extras />
-        <Gallery />
         <Reviews />
         <Location />
       </main>
