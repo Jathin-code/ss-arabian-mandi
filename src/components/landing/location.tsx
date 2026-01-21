@@ -38,7 +38,7 @@ export default function Location() {
               </Button>
               <Button asChild size="lg" variant="secondary" className="w-full sm:w-auto shadow-lg">
                  <a href="https://wa.me/919372188404" target="_blank" rel="noopener noreferrer">
-                  <MessageCircle className="mr-2" /> WhatsApp Us
+                  <MessageCircle className="mr-2" /> WhatsApp
                 </a>
               </Button>
             </div>

@@ -34,7 +34,7 @@ export default function Hero() {
           </Button>
           <Button asChild size="lg" className="bg-green-500 text-white hover:bg-green-600 shadow-lg">
             <a href="https://wa.me/919372188404" target="_blank" rel="noopener noreferrer">
-              <MessageCircle className="mr-2" /> WhatsApp Order
+              <MessageCircle className="mr-2" /> WhatsApp
             </a>
           </Button>
           <Button asChild size="lg" variant="secondary" className="shadow-lg">
